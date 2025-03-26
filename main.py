@@ -184,7 +184,7 @@ def decrypt_data(custom_extension: str, cipher_builder: CipherBuilder, readme_ge
                         os.remove(file_remove)
                     else:
                         shutil.rmtree(file_remove)
-                    print(f'{Fore.RED}Removing Encrypted File : {file_remove}...{Style.RESET_ALL}')
+                    print(f'{Fore.RED}Removing File : {file_remove}...{Style.RESET_ALL}')
                     sleep(0.03)
                 
                 except PermissionError as pe:
